@@ -1,0 +1,9 @@
+{
+  "name": "screenline-remote-plus",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Homey app for Pellini ScreenLine 433 MHz blinds",
+  "main": "app.js",
+  "dependencies": {"homey-rfdriver": "^1.4.0"},
+  "devDependencies": {"athom-cli": "^3.0.0"}
+}
