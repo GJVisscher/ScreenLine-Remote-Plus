@@ -4,7 +4,7 @@
   "name": {"en": "ScreenLine Remote Plus", "nl": "ScreenLine Remote Plus"},
   "description": {"en": "433 MHz support for Pellini ScreenLine blinds (SL2392S159).", "nl": "433 MHz-ondersteuning voor Pellini ScreenLine jaloezieën (SL2392S159)."},
   "category": "climate",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "compatibility": ">=5.0.0",
   "author": {"name": "ScreenLine Remote Plus contributors"},
   "bugs": {"url": "https://github.com/GJVisscher/ScreenLine-Remote-Plus/issues"},
