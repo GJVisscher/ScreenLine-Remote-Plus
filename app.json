@@ -106,8 +106,8 @@
         }
       ],
       "images": {
-        "large": "./drivers/SL2392S159/assets/images/large.svg",
-        "small": "./drivers/SL2392S159/assets/images/small.svg"
+        "large": "./drivers/SL2392S159/assets/images/large.png",
+        "small": "./drivers/SL2392S159/assets/images/small.png"
       }
     }
   ],
@@ -115,7 +115,7 @@
     "homey:wireless:433"
   ],
   "images": {
-    "large": "./assets/images/large.svg",
-    "small": "./assets/images/small.svg"
+    "large": "./assets/images/large.png",
+    "small": "./assets/images/small.png"
   }
 }
